@@ -4,7 +4,7 @@ A script to convert the mess of PocketBook notes HTML exports into usable Markdo
 ## Current features
 - extract title, author, highlighted snippets and comment
 - attempt concatenation of short snippets into sentences
-- attempt subdivision into paragraphs
+- format text one sentence per line (with punctuation- and language-agnostic segmentation via [wtpsplit](https://github.com/segment-any-text/wtpsplit))
 - ignore linebreaks from PDFs
 - maintain relationship between highlighted text and comments (the highlighted snippet is marked in bold and the comment attached to it follows it, enclosed in square brackets)
 
@@ -50,5 +50,6 @@ is converted to
 > Fontich och Camps (2014) konstaterar däremot att eftersom elever har en viss implicit kunskap  om språk, eller epilingvistisk förståelse  som Gombert (1992) uttrycker det, kan vara **från implicit till explicit och tvärtom.** [ännu mer inom andraspråksinlärning!] 
 
 ## Planned features
-- format text one sentence per line
-- deal with hyphenation.
+- deal with hyphenation
+- add missing spaces due to linebreaks in the PDF
+- attempt to reorder sentences (they may go out of order when highlights come from a PDF multiple columns in the same page)
